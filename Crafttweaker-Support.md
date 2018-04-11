@@ -81,3 +81,11 @@ Removes a recipe based on the input.
 Adds a mold station recipe.  The length of the array *must* be equivalent to width * height.  The ints in the array are the depth of the mold at that coordinate.  Goes from left to right, top to bottom.  The input is always a refractory clay block.  
 `removeRecipe(int[] grid)`  
 Removes a recipe based on the input grid.
+
+### Burner Heater
+`addFuel(IIngredient fuel, int time, int heat)`  
+Adds fuel to the burner heater fuel list.  The time is in ticks, usually should be the same time something would burn in a furnace.  The heat is a bit more complicated, and I don't fully understand it, but I'll just provide a few default values.  It controls how hot a specific fuel can make the heater, somehow.  
+Coal: 210
+Coal Block: 228  
+`removeFuel(IItemStack fuel)`  
+Removes a fuel that would match the given stack.
