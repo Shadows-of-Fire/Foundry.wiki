@@ -85,7 +85,7 @@ Removes a recipe based on the input grid.
 ### Burner Heater
 `addFuel(IIngredient fuel, int time, int heat)`  
 Adds fuel to the burner heater fuel list.  The time is in ticks, usually should be the same time something would burn in a furnace.  The heat is a bit more complicated, and I don't fully understand it, but I'll just provide a few default values.  It controls how hot a specific fuel can make the heater, somehow.  
-Coal: 210
+Coal: 210  
 Coal Block: 228  
 `removeFuel(IItemStack fuel)`  
 Removes a fuel that would match the given stack.
