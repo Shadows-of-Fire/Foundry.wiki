@@ -78,7 +78,7 @@ Removes a recipe based on the input.
   
 ### Mold Station
 `addRecipe(IItemStack output, int width, int height, int[] grid)`  
-Adds a mold station recipe.  The length of the array *must* be equivalent to width * height.  The ints in the array are the depth of the mold at that coordinate.  Goes from left to right, top to bottom.  The input is always a refractory clay block.  
+Adds a mold station recipe.  The length of the array *must* be equivalent to width * height.  The ints in the array are the depth of the mold at that coordinate.  Ints in the array must be between 0 and 4, inclusive.  Goes from left to right, top to bottom.  The input is always a refractory clay block.  
 `removeRecipe(int[] grid)`  
 Removes a recipe based on the input grid.
 
