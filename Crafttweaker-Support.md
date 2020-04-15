@@ -5,6 +5,7 @@ Since the FTB Wiki's page of CrT support is a little out of date, this page is b
 All zen classes are `mods.foundry.X`, where X is the type of machine below without spaces.
 
 Foundry also adds its own type of `IIngredient`, the `OreStack`.  Since many foundry machines allow you to specify oredict inputs and specify a number required, the `OreStack` was created to allow this.  An `OreStack` is made by `<orestack:oreName> * n`, where `oreName` is the actual oredict string, and `n` is the number required.  Foundry machines that take an `IIngredient` will support `OreStack` as well as the other defaults for IIngredient.  Foundry inputs *are* nbt sensitive.
+`.clear()` can be used in all machines and removes all current recipes from that machine.
 
 ## Machines Supported
 
